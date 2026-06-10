@@ -1,0 +1,217 @@
+/*cabeçalho*/
+header img {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+}
+
+/*Conteudo principal*/
+main {
+  min-height: 70vh;
+}
+
+#section-banners,
+#section-vendidos,
+#section-novidades,
+#section-galeria {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+/*banner*/
+#section-banners img {
+  height: 500px;
+  object-fit: cover;
+}
+
+/*Produtos vendidos*/
+#section-vendidos {
+  text-align: center;
+}
+
+#section-vendidos h2 {
+  font-weight: bold;
+  padding: 20px;
+}
+
+#section-vendidos img {
+  height: 300px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+#section-vendidos .card {
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+#section-vendidos .preco {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/*Novidades*/
+#section-novidades {
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+#section-novidades h2 {
+  font-weight: bold;
+  padding: 20px;
+}
+
+#section-novidades .card {
+  position: relative;
+  border-radius: 10px;
+}
+
+#section-novidades img {
+  height: 200px;
+  border-radius: 10px 10px 0 0;
+  object-fit: cover;
+}
+
+#section-novidades .preco {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#section-novidades .badge-novo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+#section-novidades .btn-favorito.favorito-ativo {
+  color: #fff;
+  background-color: #dc3545;
+}
+
+/*Galeria*/
+#section-galeria {
+  text-align: center;
+}
+
+#section-galeria h2 {
+  font-weight: bold;
+  padding: 20px;
+}
+
+#section-galeria .galeria-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+#section-galeria .galeria-img:hover {
+  transform: scale(1.03);
+}
+
+/*Rodapé*/
+footer {
+  position: relative;
+  bottom: 0;
+  background-color: #212529;
+  color: #fff;
+}
+
+footer p {
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+  margin: 0;
+}
+
+/*Botão Voltar topo*/
+#voltar-topo {
+  position: fixed;
+  bottom: 5px;
+  right: 50px;
+  background-color: #fff;
+}
+
+/* página de login  */
+#section-login {
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+#section-login h1 {
+  text-align: center;
+}
+
+#section-login input {
+  width: 100%;
+}
+
+/* Formulário de cadastro*/
+#section-cadastro {
+  padding: 5px;
+  text-align: center;
+  background-color: #fff;
+}
+
+#form-cadastrar {
+  padding: 50px;
+  display: none;
+}
+
+#form-cadastrar input {
+  width: 100%;
+}
+
+/* Media queries - responsividade */
+@media (max-width: 768px) {
+  header img {
+    height: 50px;
+    width: 50px;
+  }
+
+  #section-banners img {
+    height: 300px;
+  }
+
+  #section-vendidos img {
+    height: 220px;
+  }
+
+  #section-novidades img {
+    height: 160px;
+  }
+
+  #section-galeria .galeria-img {
+    height: 130px;
+  }
+
+  #section-login {
+    margin-top: 40px;
+  }
+
+  #voltar-topo {
+    right: 15px;
+    bottom: 15px;
+    font-size: 0.8rem;
+    padding: 5px 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  #section-banners img {
+    height: 200px;
+  }
+
+  #section-vendidos .card-group {
+    flex-direction: column;
+  }
+
+  #form-cadastrar {
+    padding: 20px;
+  }
+}
